@@ -10,3 +10,4 @@
 | grid | Allows an optional grid define with -g (columns) and -l (rows) |
 | gridnav | Allows horizontal navigation for grid |
 | xresources-alt | Allows dmenu to use your xresources |
+| topmargin | Custom patch that spawns dmenu just below the topbar if -tm is set | 
